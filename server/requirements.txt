@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain-community
+langchain-groq
+pinecone
+google-generativeai
+langchain-google-genai
+pypdf
+python-dotenv
+pydantic
+tqdm

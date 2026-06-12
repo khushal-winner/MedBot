@@ -1,0 +1,5 @@
+# Local development
+API_URL = "http://127.0.0.1:8000"
+
+# When deployed, comment above and use your Render URL:
+# API_URL = "https://your-app-name.onrender.com"

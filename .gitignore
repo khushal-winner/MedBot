@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.pyc
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+
+server/.env
+server/uploaded_docs/
+server/test.py
